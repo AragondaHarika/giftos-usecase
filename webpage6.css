@@ -1,0 +1,184 @@
+body{
+    font-family:Arial, sans-serif;
+    margin:0;
+    padding:0;
+}
+.navbar{
+    padding:10px 10px;
+    height:23px;
+    text-align:center;
+    border:1px solid black;
+}
+.navbar ul{
+    list-style-type:none;
+    margin:0 ;
+    padding:0;
+    overflow:hidden;
+}
+.navbar li{
+    display:inline-block;
+   
+}  
+.navbar li a{
+    display:block;
+    color:#000;
+    text-align:center;
+    padding:1px 25px;
+    text-decoration: none;
+   
+}
+.fa-search{
+    font-size:20px;
+}
+h2{
+    line-height: 1.5;
+    font-size: 23px;
+    margin-top:0;
+    text-align: center;
+    padding:none;
+    margin-bottom:5px;
+    background-color:white;
+}
+.container h2{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 40%;
+    font-display: auto;
+    font-style: Bold;
+    padding:none;
+    
+}
+.main{
+    padding: 50px 20px;
+    text-align: center;
+    margin-top:10%
+}
+.form-container {
+    width: 300px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: #fcfdfa;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 2px;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 26px;
+    border: 1px solid #68de8f;
+    border-radius: 9px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e06666;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer{
+    background: #222;
+    color: #f8eded;
+    padding: 0px;
+    height: 280px;
+}
+.footer-content{
+    display:flex;
+    justify-content:center;
+    padding: 20px;
+    font-size:small;
+    
+}
+.footer-content div{
+    max-width:248px;
+    font-size: small;
+    margin-left:40px;
+    width:70%;
+}
+.footer-bottom{
+    text-align:center;
+    padding-top: 3px;
+}
+.footer-bottom p{
+    margin: 0;
+}    
+.form{
+    margin-top:10px;
+    font-size: small;
+}
+.row {
+    text-align:center;
+    margin-top: -18px;
+}
+.img2 {  
+    margin-left:45%;
+}
+.img2 a svg{
+    margin-top: 30px;
+}
+.rights h5{
+    text-align: center;
+    margin-top: 3px;
+}
+.newsLetter h3{
+    font-size: small;
+}
+.Need-Help{
+    margin-left: -18px;
+}
+.newsletter button{
+    background: #ed7470;
+}
+.signup-text {
+    color: #007bff; /* Initial color */
+    cursor: pointer; /* Indicates the text is clickable */
+    transition: color 0.3s ease; /* Smooth transition for color change */
+  }
+  
+  .signup-text:hover {
+    color: #ff5733; /* Hover color */
+    text-decoration: underline; /* Adds an underline on hover */
+  }
+  .login-text {
+    color: #007bff; /* Initial color */
+    cursor: pointer; /* Indicates the text is clickable */
+    transition: color 0.3s ease, text-decoration 0.3s ease; /* Smooth transition for color and underline */
+  }
+  
+  .login-text:hover {
+    color: #ff5733; /* Hover color */
+    text-decoration: underline; /* Adds an underline on hover */
+  }
+    

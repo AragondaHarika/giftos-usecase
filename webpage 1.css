@@ -1,0 +1,209 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 0;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: rgb(245, 160, 174);
+    position: relative; /* Make container the reference point */
+}
+
+.girl {
+    width: 10%;
+    height: 70%;
+    margin-right: 100px;
+    margin-bottom: 10%;
+    margin-top: 10px;
+}
+
+.button {
+    color: white;
+    background-color: rgb(243, 137, 154);
+    font-style: Bold;
+    position: absolute; /* Position button at the bottom */
+    bottom: 35%; /* Distance from the bottom of the container */
+    left: 5%;
+    transform: translateX(-50%); /* Center button horizontally */
+}
+
+p {
+    font-size: 18px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+h2 {
+    line-height: 1;
+    font-size: 23px;
+    margin-top: 0;
+    text-align: center;
+    padding: none;
+    margin-bottom: 5px;
+    background-color: white;
+}
+
+.navbar {
+    padding: 14px 10px;
+    height: 20px;
+    text-align: center;
+    background-color: bisque;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar li a {
+    display: block;
+    color: #000;
+    text-align: center;
+    padding: 1px 25px;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+.fa-search {
+    font-size: 20px;
+}
+.down{
+    
+    width:100%;
+    height: 212px;
+    display:flex;
+    flex-wrap:wrap;
+    background-color:rgb(121, 214, 237);
+    margin-top: 20px;
+   
+}
+.product-item.src{
+    background-color: aqua;
+}
+/* General Layout for Products */
+.shop-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns for product grid */
+    gap: 2px; /* Smaller gap between items */
+    margin: 10px;
+    width: 40%;
+    margin-left: 30%;
+}
+
+/* Style for each product */
+.product {
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 5px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 80%;  /* Smaller product image */
+    height: auto;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    overflow-y: auto;
+    transition: 0.5s;
+    padding-top: 60px;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar a {
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #f1f1f1;
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 36px;
+    color: white;
+    margin-left: 50px;
+    cursor: pointer;
+}
+
+.sidebar .product {
+    width: 90%;
+    margin: 10px auto;
+    border: none;
+    box-shadow: none;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar .product img {
+    width: 70%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.view-all-products {
+    text-align: center;
+    margin: 20px;
+}
+
+#viewAllBtn {
+    padding: 4px 20px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 1%;
+}
+
+#viewAllBtn:hover {
+    background-color: #218838;
+}
+
